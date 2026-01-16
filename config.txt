@@ -1,0 +1,23 @@
+// Nome da empresa
+empresa: Braveo
+
+// cnpj da empresa
+cnpj: 51008925000110
+
+// Provedor do protocolo de email (Gmail)
+provedor: outlook
+
+// Gmail a ser usado no envio dos logs
+email: zdt@zdttech.com.br
+destinatarios: braveo@zdttech.com.br, zdt@zdttech.com.br
+
+// Senha de aplicação do email 
+senha: xfdmpxbxfhkxdhzc
+
+// Nome ou apelido do arquivo de logs
+// Caminho absoluto do arquivo de logs nomeado acima
+nome: DBACCESS
+caminho: D:\ZDT\coletor_logs\logs\DBACCESS - dbaccess.log
+
+
+// Para adicionar mais arquivos de log, mantenha a sintaxe e a ordem dos parametros acima ('nome' e depois 'caminho').
